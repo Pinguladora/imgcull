@@ -7,7 +7,7 @@ go = "1.27.3"
 golangci-lint = "2.15.0"
 goreleaser = "2.20.3"
 pinact = "5.0.2"
-prek = "0.5.12"
+prek = "0.6.0"
 syft = "1.57.2"
 upx = "5.3.1"
 
