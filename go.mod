@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/rs/zerolog v1.35.1
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 )
 
 require (
